@@ -1,0 +1,360 @@
+/* Reset e configurações básicas */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 0;
+}
+
+/* Cabeçalho */
+.header {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    padding: 40px 30px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.photo-container {
+    flex-shrink: 0;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.header-text {
+    flex: 1;
+    text-align: left;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.header h2 {
+    font-size: 1.3em;
+    font-weight: normal;
+    opacity: 0.9;
+}
+
+/* Seções */
+.section {
+    padding: 30px;
+    border-bottom: 1px solid #eee;
+}
+
+.section:last-child {
+    border-bottom: none;
+}
+
+.section h3 {
+    color: #2c3e50;
+    font-size: 1.4em;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #3498db;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Informações de contato */
+.contact-info p {
+    margin-bottom: 8px;
+    font-size: 1em;
+}
+
+.contact-info strong {
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* Listas */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+ul li {
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+
+ul li:before {
+    content: "•";
+    color: #3498db;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Experiência profissional */
+.job {
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #3498db;
+    border-radius: 0 5px 5px 0;
+}
+
+.job h4 {
+    color: #2c3e50;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.job p {
+    margin-bottom: 5px;
+}
+
+.job strong {
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* Categorias de cursos */
+.course-category {
+    margin-bottom: 25px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    border-left: 4px solid #27ae60;
+}
+
+.course-category h4 {
+    color: #2c3e50;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.course-category ul li {
+    margin-bottom: 10px;
+    font-size: 0.95em;
+}
+
+/* Seção de Transição de Carreira */
+.career-transition {
+    background: linear-gradient(135deg, #e8f4f8, #f0f8ff);
+    border-left: 5px solid #3498db;
+}
+
+.transition-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.transition-text p {
+    font-size: 1.1em;
+    line-height: 1.7;
+    color: #2c3e50;
+    text-align: justify;
+    margin-bottom: 0;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.skill-category {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-top: 3px solid #3498db;
+}
+
+.skill-category h4 {
+    color: #2c3e50;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.skill-category ul {
+    margin: 0;
+}
+
+.skill-category ul li {
+    margin-bottom: 8px;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.transition-highlight {
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.transition-highlight p {
+    margin: 0;
+    font-size: 1em;
+    color: #856404;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .container {
+        margin: 0;
+        box-shadow: none;
+    }
+    
+    .header {
+        padding: 30px 20px;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .header-text {
+        text-align: center;
+    }
+    
+    .profile-photo {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .header h1 {
+        font-size: 2em;
+    }
+    
+    .header h2 {
+        font-size: 1.1em;
+    }
+    
+    .section {
+        padding: 20px;
+    }
+    
+    .section h3 {
+        font-size: 1.2em;
+    }
+    
+    .job, .course-category {
+        padding: 15px;
+    }
+    
+    .contact-info p {
+        font-size: 0.9em;
+    }
+    
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .skill-category {
+        padding: 15px;
+    }
+    
+    .transition-text p {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 1.8em;
+    }
+    
+    .header h2 {
+        font-size: 1em;
+    }
+    
+    .profile-photo {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .section {
+        padding: 15px;
+    }
+    
+    .job, .course-category {
+        padding: 12px;
+    }
+    
+    .skill-category {
+        padding: 12px;
+    }
+    
+    .transition-highlight {
+        padding: 15px;
+    }
+}
+
+/* Melhorias visuais */
+.section p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.job:last-child {
+    margin-bottom: 0;
+}
+
+.course-category:last-child {
+    margin-bottom: 0;
+}
+
+/* Destaque para informações importantes */
+.contact-info {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Hover effects */
+.job:hover {
+    background-color: #e8f4f8;
+    transition: background-color 0.3s ease;
+}
+
+.course-category:hover {
+    background-color: #e8f5e8;
+    transition: background-color 0.3s ease;
+}
